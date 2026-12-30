@@ -106,11 +106,11 @@
 		<key>com.apple.dt.Xcode</key>
 		<dict>
 			<key>modified</key>
-			<date>2026-06-23T15:59:45Z</date>
+			<date>2026-12-02T14:50:58Z</date>
 			<key>path</key>
 			<string>Manifests/ManagedPreferencesApple/com.apple.dt.Xcode.plist</string>
 			<key>version</key>
-			<integer>2</integer>
+			<integer>4</integer>
 		</dict>
 		<key>com.apple.finder</key>
 		<dict>
@@ -313,6 +313,15 @@
 			<key>version</key>
 			<integer>4</integer>
 		</dict>
+		<key>com.DigiDNA.iMazingProfileEditorMac</key>
+		<dict>
+			<key>modified</key>
+			<date>2026-11-13T08:52:00Z</date>
+			<key>path</key>
+			<string>Manifests/ManagedPreferencesApplications/com.DigiDNA.iMazingProfileEditorMac.plist</string>
+			<key>version</key>
+			<real>1.0</real>
+		</dict>
 		<key>com.ThomsonResearchSoft.EndNote</key>
 		<dict>
 			<key>modified</key>
@@ -361,11 +370,11 @@
 		<key>com.anthropic.claudefordesktop</key>
 		<dict>
 			<key>modified</key>
-			<date>2026-09-28T00:00:00Z</date>
+			<date>2026-11-03T12:45:28Z</date>
 			<key>path</key>
 			<string>Manifests/ManagedPreferencesApplications/com.anthropic.claudefordesktop.plist</string>
 			<key>version</key>
-			<integer>7</integer>
+			<integer>8</integer>
 		</dict>
 		<key>com.apple.Compressor</key>
 		<dict>
@@ -730,11 +739,11 @@
 		<key>com.jamf.setupmanager</key>
 		<dict>
 			<key>modified</key>
-			<date>2026-06-23T15:59:45Z</date>
+			<date>2026-12-11T14:45:00Z</date>
 			<key>path</key>
 			<string>Manifests/ManagedPreferencesApplications/com.jamf.setupmanager.plist</string>
 			<key>version</key>
-			<integer>7</integer>
+			<integer>10</integer>
 		</dict>
 		<key>com.jamf.trust</key>
 		<dict>
@@ -766,7 +775,7 @@
 		<key>com.jigsaw24.Elevate24SecurityExtension</key>
 		<dict>
 			<key>modified</key>
-			<date>2026-10-06T12:00:00Z</date>
+			<date>2026-10-30T15:21:31Z</date>
 			<key>path</key>
 			<string>Manifests/ManagedPreferencesApplications/com.jigsaw24.ElevateSecurityLogs.plist</string>
 			<key>version</key>
@@ -838,16 +847,25 @@
 		<key>com.microsoft.OneDrive</key>
 		<dict>
 			<key>modified</key>
-			<date>2026-06-23T15:59:45Z</date>
+			<date>2026-12-16T12:00:00Z</date>
 			<key>path</key>
 			<string>Manifests/ManagedPreferencesApplications/com.microsoft.OneDrive.plist</string>
 			<key>version</key>
-			<integer>7</integer>
+			<integer>8</integer>
+		</dict>
+		<key>com.microsoft.OneDrive-mac</key>
+		<dict>
+			<key>modified</key>
+			<date>2026-12-16T12:00:00Z</date>
+			<key>path</key>
+			<string>Manifests/ManagedPreferencesApplications/com.microsoft.OneDrive-mac.plist</string>
+			<key>version</key>
+			<integer>8</integer>
 		</dict>
 		<key>com.microsoft.OneDriveUpdater</key>
 		<dict>
 			<key>modified</key>
-			<date>2026-06-23T15:59:45Z</date>
+			<date>2026-12-15T12:00:00Z</date>
 			<key>path</key>
 			<string>Manifests/ManagedPreferencesApplications/com.microsoft.OneDriveUpdater.plist</string>
 			<key>version</key>
@@ -1123,14 +1141,23 @@
 			<key>version</key>
 			<integer>1</integer>
 		</dict>
+		<key>com.twocanoes.dfu-blaster-pro</key>
+		<dict>
+			<key>modified</key>
+			<date>2026-11-03T08:58:48Z</date>
+			<key>path</key>
+			<string>Manifests/ManagedPreferencesApplications/com.twocanoes.dfu-blaster-pro.plist</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
 		<key>com.twocanoes.xcreds</key>
 		<dict>
 			<key>modified</key>
-			<date>2026-06-23T15:59:45Z</date>
+			<date>2026-12-16T15:20:00Z</date>
 			<key>path</key>
 			<string>Manifests/ManagedPreferencesApplications/com.twocanoes.xcreds.plist</string>
 			<key>version</key>
-			<integer>16</integer>
+			<integer>18</integer>
 		</dict>
 		<key>com.unity3d.UnityEditor5.x</key>
 		<dict>
@@ -1228,6 +1255,15 @@
 			<date>2026-06-23T15:59:45Z</date>
 			<key>path</key>
 			<string>Manifests/ManagedPreferencesApplications/fr.handbrake.HandBrake.plist</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<key>fr.jeremyb.sumb</key>
+		<dict>
+			<key>modified</key>
+			<date>2026-10-19T03:51:36Z</date>
+			<key>path</key>
+			<string>Manifests/ManagedPreferencesApplications/fr.jeremyb.sumb.plist</string>
 			<key>version</key>
 			<integer>1</integer>
 		</dict>
@@ -1546,7 +1582,7 @@
 		<key>com.apple.AssetCache.managed</key>
 		<dict>
 			<key>modified</key>
-			<date>2026-09-17T18:53:46Z</date>
+			<date>2026-11-10T14:06:58Z</date>
 			<key>path</key>
 			<string>Manifests/ManifestsApple/com.apple.AssetCache.managed.plist</string>
 			<key>version</key>
@@ -1663,7 +1699,7 @@
 		<key>com.apple.SetupAssistant.managed</key>
 		<dict>
 			<key>modified</key>
-			<date>2026-09-17T18:53:46Z</date>
+			<date>2026-12-17T16:05:15Z</date>
 			<key>path</key>
 			<string>Manifests/ManifestsApple/com.apple.SetupAssistant.managed.plist</string>
 			<key>version</key>
@@ -1708,7 +1744,7 @@
 		<key>com.apple.TCC.configuration-profile-policy</key>
 		<dict>
 			<key>modified</key>
-			<date>2026-09-17T18:53:46Z</date>
+			<date>2026-12-17T16:05:15Z</date>
 			<key>path</key>
 			<string>Manifests/ManifestsApple/com.apple.TCC.configuration-profile-policy.plist</string>
 			<key>version</key>
@@ -1753,7 +1789,7 @@
 		<key>com.apple.applicationaccess-iOS</key>
 		<dict>
 			<key>modified</key>
-			<date>2026-09-17T18:53:46Z</date>
+			<date>2026-12-04T09:33:17Z</date>
 			<key>path</key>
 			<string>Manifests/ManifestsApple/com.apple.applicationaccess-iOS.plist</string>
 			<key>version</key>
@@ -1762,7 +1798,7 @@
 		<key>com.apple.applicationaccess-macOS</key>
 		<dict>
 			<key>modified</key>
-			<date>2026-09-17T18:53:46Z</date>
+			<date>2026-12-04T09:33:17Z</date>
 			<key>path</key>
 			<string>Manifests/ManifestsApple/com.apple.applicationaccess-macOS.plist</string>
 			<key>version</key>
@@ -1960,7 +1996,7 @@
 		<key>com.apple.extensiblesso</key>
 		<dict>
 			<key>modified</key>
-			<date>2026-10-21T16:37:23Z</date>
+			<date>2026-12-04T09:33:17Z</date>
 			<key>path</key>
 			<string>Manifests/ManifestsApple/com.apple.extensiblesso.plist</string>
 			<key>version</key>
@@ -2311,11 +2347,11 @@
 		<key>com.apple.security.firewall</key>
 		<dict>
 			<key>modified</key>
-			<date>2026-09-17T18:53:46Z</date>
+			<date>2026-11-26T13:39:26Z</date>
 			<key>path</key>
 			<string>Manifests/ManifestsApple/com.apple.security.firewall.plist</string>
 			<key>version</key>
-			<integer>4</integer>
+			<integer>5</integer>
 		</dict>
 		<key>com.apple.security.pem</key>
 		<dict>
@@ -2461,6 +2497,15 @@
 			<key>version</key>
 			<integer>1</integer>
 		</dict>
+		<key>com.apple.systempolicy.rule</key>
+		<dict>
+			<key>modified</key>
+			<date>2026-12-01T11:04:02Z</date>
+			<key>path</key>
+			<string>Manifests/ManifestsApple/com.apple.systempolicy.rule.plist</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
 		<key>com.apple.systempreferences</key>
 		<dict>
 			<key>modified</key>
@@ -2571,6 +2616,6 @@
 		</dict>
 	</dict>
 	<key>date</key>
-	<date>2026-10-27T13:40:38Z</date>
+	<date>2026-12-17T16:10:00Z</date>
 </dict>
 </plist>
